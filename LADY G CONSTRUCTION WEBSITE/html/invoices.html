@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LADY G Construction</title>
+
+    <!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- INVOICES CSS -->
+    <link rel="stylesheet" href="../css/invoices.css">
+
+    <!-- AUTH CSS -->
+    <link rel="stylesheet" href="../css/auth.css">
+
+    <!-- DASHBOARD CSS -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <!-- ADMIN CSS -->
+    <link rel="stylesheet" href="../css/admin.css">
+
+    <!-- DARK MODE CSS -->
+    <link rel="stylesheet" href="../css/darkmode.css">
+
+</head>
+<body>
+
+
+<!-- ======================================== -->
+<!-- INVOICES LAYOUT -->
+<!-- ======================================== -->
+
+<section class="invoices-layout">
+
+
+    <!-- ======================================== -->
+    <!-- SIDEBAR -->
+    <!-- ======================================== -->
+
+    <aside class="invoice-sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="invoice-logo">
+
+            <div class="modern-logo">
+
+                <span>L</span>
+
+            </div>
+
+            <h2>
+                Invoice Center
+            </h2>
+
+        </div>
+
+
+        <!-- MENU -->
+
+        <ul class="invoice-menu">
+
+
+            <li>
+
+                <a href="../html/dashboard.html">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="../images/Projects/Grace Worship Center.avif">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    Projects
+
+                </a>
+
+            </li>
+
+
+            <li class="active">
+
+                <a href="#">
+
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                    Invoices
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="../html/appointments.html">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Appointments
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="../html/chat.html">
+
+                    <i class="fa-solid fa-comments"></i>
+
+                    Messages
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ======================================== -->
+    <!-- MAIN CONTENT -->
+    <!-- ======================================== -->
+
+    <main class="invoice-main">
+
+
+        <!-- ======================================== -->
+        <!-- TOPBAR -->
+        <!-- ======================================== -->
+
+        <div class="invoice-topbar">
+
+            <div class="invoice-search">
+
+                <input type="text"
+                    placeholder="Search invoices...">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </div>
+
+
+            <button class="btn btn-primary">
+
+                Generate Invoice
+
+            </button>
+
+        </div>
+
+
+        <!-- ======================================== -->
+        <!-- INVOICE STATISTICS -->
+        <!-- ======================================== -->
+
+        <section class="invoice-stats">
+
+
+            <!-- CARD -->
+
+            <div class="invoice-stat-card">
+
+                <i class="fa-solid fa-file-invoice"></i>
+
+                <h2 class="counter"
+                    data-target="120">
+
+                    0
+
+                </h2>
+
+                <p>
+                    Total Invoices
+                </p>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="invoice-stat-card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2 class="counter"
+                    data-target="90">
+
+                    0
+
+                </h2>
+
+                <p>
+                    Paid Invoices
+                </p>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="invoice-stat-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h2 class="counter"
+                    data-target="20">
+
+                    0
+
+                </h2>
+
+                <p>
+                    Pending Payments
+                </p>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="invoice-stat-card">
+
+                <i class="fa-solid fa-dollar-sign"></i>
+
+                <h2>
+                    $450K
+                </h2>
+
+                <p>
+                    Total Revenue
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- INVOICE TABLE -->
+        <!-- ======================================== -->
+
+        <section class="invoice-table-section section">
+
+            <div class="table-responsive">
+
+                <table class="invoice-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Invoice ID
+                            </th>
+
+                            <th>
+                                Client
+                            </th>
+
+                            <th>
+                                Project
+                            </th>
+
+                            <th>
+                                Amount
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Due Date
+                            </th>
+
+                            <th>
+                                Actions
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+
+                        <!-- ROW -->
+
+                        <tr>
+
+                            <td>
+                                INV-1001
+                            </td>
+
+                            <td>
+                                David Wilson
+                            </td>
+
+                            <td>
+                                Luxury Villa
+                            </td>
+
+                            <td>
+                                $25,000
+                            </td>
+
+                            <td>
+
+                                <span class="paid-status">
+
+                                    Paid
+
+                                </span>
+
+                            </td>
+
+                            <td>
+                                June 10, 2026
+                            </td>
+
+                            <td>
+
+                                <div class="table-actions">
+
+                                    <button>
+
+                                        <i class="fa-solid fa-download"></i>
+
+                                    </button>
+
+                                    <button>
+
+                                        <i class="fa-solid fa-eye"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                        <!-- ROW -->
+
+                        <tr>
+
+                            <td>
+                                INV-1002
+                            </td>
+
+                            <td>
+                                Sarah Johnson
+                            </td>
+
+                            <td>
+                                Office Complex
+                            </td>
+
+                            <td>
+                                $40,000
+                            </td>
+
+                            <td>
+
+                                <span class="pending-status">
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                            <td>
+                                June 25, 2026
+                            </td>
+
+                            <td>
+
+                                <div class="table-actions">
+
+                                    <button>
+
+                                        <i class="fa-solid fa-download"></i>
+
+                                    </button>
+
+                                    <button>
+
+                                        <i class="fa-solid fa-eye"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+        
+        
+          <!-- ======================================== -->
+        <!-- INVOICE CARDS -->
+        <!-- ======================================== -->
+        <section class="invoice-grid section">
+
+
+            <!-- CARD -->
+
+            <div class="invoice-card">
+
+                <div class="invoice-card-header">
+
+                    <h3>
+                        INV-1003
+                    </h3>
+
+                    <span class="paid-status">
+
+                        Paid
+
+                    </span>
+
+                </div>
+
+                <div class="invoice-card-body">
+
+                    <p>
+
+                        <strong>Client:</strong>
+
+                        Michael James
+
+                    </p>
+
+                    <p>
+
+                        <strong>Project:</strong>
+
+                        Apartment Complex
+
+                    </p>
+
+                    <p>
+
+                        <strong>Amount:</strong>
+
+                        $15,000
+
+                    </p>
+
+                    <p>
+
+                        <strong>Due Date:</strong>
+
+                        July 01, 2026
+
+                    </p>
+
+                </div>
+
+                <div class="invoice-card-buttons">
+
+                    <button class="btn btn-primary">
+
+                        Download PDF
+
+                    </button>
+
+                    <button class="btn btn-secondary">
+
+                        View Details
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="invoice-card">
+
+                <div class="invoice-card-header">
+
+                    <h3>
+                        INV-1004
+                    </h3>
+
+                    <span class="pending-status">
+
+                        Pending
+
+                    </span>
+
+                </div>
+
+                <div class="invoice-card-body">
+
+                    <p>
+
+                        <strong>Client:</strong>
+
+                        Jessica Brown
+
+                    </p>
+
+                    <p>
+
+                        <strong>Project:</strong>
+
+                        Smart Home
+
+                    </p>
+
+                    <p>
+
+                        <strong>Amount:</strong>
+
+                        $30,000
+
+                    </p>
+
+                    <p>
+
+                        <strong>Due Date:</strong>
+
+                        July 15, 2026
+
+                    </p>
+
+                </div>
+
+                <div class="invoice-card-buttons">
+
+                    <button class="btn btn-primary">
+
+                        Pay Now
+
+                    </button>
+
+                    <button class="btn btn-secondary">
+
+                        View Details
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- PAYMENT METHODS -->
+        <!-- ======================================== -->
+
+        <section class="payment-methods section">
+
+            <div class="section-title">
+
+                <h2>
+                    Payment Methods
+                </h2>
+
+            </div>
+
+            <div class="payment-grid">
+
+
+                <!-- METHOD -->
+
+                <div class="payment-card">
+
+                    <i class="fa-brands fa-cc-visa"></i>
+
+                    <h3>
+                        Visa Card
+                    </h3>
+
+                </div>
+
+
+                <!-- METHOD -->
+
+                <div class="payment-card">
+
+                    <i class="fa-brands fa-paypal"></i>
+
+                    <h3>
+                        PayPal
+                    </h3>
+
+                </div>
+
+
+                <!-- METHOD -->
+
+                <div class="payment-card">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    <h3>
+                        Bank Transfer
+                    </h3>
+
+                </div>
+
+
+                <!-- METHOD -->
+
+                <div class="payment-card">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    <h3>
+                        Digital Wallet
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- RECENT TRANSACTIONS -->
+        <!-- ======================================== -->
+
+        <section class="recent-transactions section">
+
+            <div class="section-title">
+
+                <h2>
+                    Recent Transactions
+                </h2>
+
+            </div>
+
+            <div class="transaction-list">
+
+
+                <!-- TRANSACTION -->
+
+                <div class="transaction-item">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <div>
+
+                        <h3>
+                            Payment Received
+                        </h3>
+
+                        <p>
+                            David Wilson paid $25,000
+                            for Luxury Villa project.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        2h ago
+                    </span>
+
+                </div>
+
+
+                <!-- TRANSACTION -->
+
+                <div class="transaction-item">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <div>
+
+                        <h3>
+                            Invoice Pending
+                        </h3>
+
+                        <p>
+                            Jessica Brown invoice awaiting payment.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        5h ago
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</section> 
+</body>
+</html>

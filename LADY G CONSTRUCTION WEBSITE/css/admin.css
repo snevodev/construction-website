@@ -1,0 +1,986 @@
+/* ========================================= */
+/* ADMIN.CSS */
+/* ADMIN PANEL STYLING */
+/* LADY G CONSTRUCTION WEBSITE */
+/* ========================================= */
+
+
+/* ========================================= */
+/* ADMIN LAYOUT */
+/* ========================================= */
+
+.admin-layout{
+
+display:flex;
+
+min-height:100vh;
+
+background:var(--section-bg);
+
+}
+
+
+/* ========================================= */
+/* SIDEBAR */
+/* ========================================= */
+
+.admin-sidebar{
+
+width:280px;
+
+background:var(--dark-bg);
+
+padding:30px 20px;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:100vh;
+
+overflow-y:auto;
+
+z-index:1000;
+
+transition:var(--transition-normal);
+
+}
+
+
+/* ========================================= */
+/* ADMIN LOGO */
+/* ========================================= */
+
+.admin-logo{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin-bottom:50px;
+
+}
+
+.admin-logo h2{
+
+color:var(--white);
+
+font-size:24px;
+
+}
+
+
+/* ========================================= */
+/* ADMIN MENU */
+/* ========================================= */
+
+.admin-menu{
+
+display:flex;
+
+flex-direction:column;
+
+gap:12px;
+
+}
+
+.admin-menu li{
+
+list-style:none;
+
+}
+
+.admin-menu li a{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+padding:15px 18px;
+
+border-radius:12px;
+
+color:rgba(255,255,255,0.75);
+
+font-size:16px;
+
+font-weight:500;
+
+transition:var(--transition-fast);
+
+}
+
+.admin-menu li a i{
+
+font-size:18px;
+
+}
+
+.admin-menu li a:hover,
+.admin-menu li.active a{
+
+background:var(--primary-color);
+
+color:var(--white);
+
+transform:translateX(5px);
+
+}
+
+
+/* ========================================= */
+/* MAIN CONTENT */
+/* ========================================= */
+
+.admin-main{
+
+margin-left:280px;
+
+width:calc(100% - 280px);
+
+padding:30px;
+
+}
+
+
+/* ========================================= */
+/* TOPBAR */
+/* ========================================= */
+
+.admin-topbar{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:20px;
+
+margin-bottom:40px;
+
+flex-wrap:wrap;
+
+}
+
+
+/* ========================================= */
+/* SEARCH */
+/* ========================================= */
+
+.admin-search{
+
+position:relative;
+
+width:350px;
+
+max-width:100%;
+
+}
+
+.admin-search input{
+
+width:100%;
+
+height:55px;
+
+padding:0 20px 0 55px;
+
+border:none;
+
+border-radius:12px;
+
+background:var(--white);
+
+box-shadow:var(--shadow-sm);
+
+font-size:15px;
+
+}
+
+.admin-search i{
+
+position:absolute;
+
+left:20px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* ADMIN CARDS */
+/* ========================================= */
+
+.admin-stats{
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+gap:25px;
+
+margin-bottom:40px;
+
+}
+
+
+/* ========================================= */
+/* ADMIN CARD */
+/* ========================================= */
+
+.admin-stat-card{
+
+background:var(--white);
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:var(--shadow-md);
+
+transition:var(--transition-normal);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.admin-stat-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:var(--shadow-lg);
+
+}
+
+.admin-stat-card i{
+
+font-size:45px;
+
+color:var(--primary-color);
+
+margin-bottom:20px;
+
+}
+
+.admin-stat-card h2{
+
+font-size:38px;
+
+margin-bottom:10px;
+
+}
+
+.admin-stat-card p{
+
+font-size:15px;
+
+color:var(--text-light);
+
+}
+
+
+/* ========================================= */
+/* TABLE SECTION */
+/* ========================================= */
+
+.admin-table-section{
+
+background:var(--white);
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:var(--shadow-md);
+
+margin-bottom:40px;
+
+}
+
+
+/* ========================================= */
+/* TABLE */
+/* ========================================= */
+
+.admin-table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+.admin-table thead{
+
+background:var(--primary-color);
+
+color:var(--white);
+
+}
+
+.admin-table th{
+
+padding:18px;
+
+text-align:left;
+
+font-size:15px;
+
+font-weight:600;
+
+}
+
+.admin-table td{
+
+padding:18px;
+
+border-bottom:1px solid var(--border-color);
+
+font-size:15px;
+
+}
+
+.admin-table tbody tr:hover{
+
+background:var(--light-color);
+
+}
+
+
+/* ========================================= */
+/* USER INFO */
+/* ========================================= */
+
+.table-user{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.table-user img{
+
+width:50px;
+
+height:50px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+}
+
+
+/* ========================================= */
+/* STATUS */
+/* ========================================= */
+
+.status{
+
+padding:6px 15px;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:600;
+
+display:inline-block;
+
+}
+
+.active-status{
+
+background:
+rgba(22,163,74,0.12);
+
+color:var(--success-color);
+
+}
+
+.pending-status{
+
+background:
+rgba(245,158,11,0.12);
+
+color:var(--warning-color);
+
+}
+
+.blocked-status{
+
+background:
+rgba(220,38,38,0.12);
+
+color:var(--danger-color);
+
+}
+
+
+/* ========================================= */
+/* ROLE BADGES */
+/* ========================================= */
+
+.role{
+
+padding:6px 14px;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:600;
+
+display:inline-block;
+
+}
+
+.admin-role{
+
+background:
+rgba(37,99,235,0.12);
+
+color:var(--info-color);
+
+}
+
+.client-role{
+
+background:
+rgba(22,163,74,0.12);
+
+color:var(--success-color);
+
+}
+
+.engineer-role{
+
+background:
+rgba(245,158,11,0.12);
+
+color:var(--warning-color);
+
+}
+
+
+/* ========================================= */
+/* TABLE ACTIONS */
+/* ========================================= */
+
+.table-actions{
+
+display:flex;
+
+gap:10px;
+
+}
+
+.table-actions button{
+
+width:40px;
+
+height:40px;
+
+border:none;
+
+border-radius:10px;
+
+background:var(--light-color);
+
+cursor:pointer;
+
+transition:var(--transition-fast);
+
+}
+
+.table-actions button:hover{
+
+background:var(--primary-color);
+
+color:var(--white);
+
+transform:translateY(-3px);
+
+}
+
+
+/* ========================================= */
+/* FILTER BUTTONS */
+/* ========================================= */
+
+.admin-filters{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-bottom:30px;
+
+}
+
+.admin-filters button{
+
+padding:12px 25px;
+
+border:none;
+
+border-radius:30px;
+
+background:var(--light-gray);
+
+font-size:15px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:var(--transition-fast);
+
+}
+
+.admin-filters button.active,
+.admin-filters button:hover{
+
+background:var(--primary-color);
+
+color:var(--white);
+
+}
+
+
+/* ========================================= */
+/* PROJECT GRID */
+/* ========================================= */
+
+.admin-project-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+
+/* ========================================= */
+/* PROJECT CARD */
+/* ========================================= */
+
+.admin-project-card{
+
+background:var(--white);
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:var(--shadow-md);
+
+transition:var(--transition-normal);
+
+}
+
+.admin-project-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:var(--shadow-lg);
+
+}
+
+.admin-project-card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+.project-card-content{
+
+padding:25px;
+
+}
+
+.project-card-content h3{
+
+font-size:24px;
+
+margin-bottom:10px;
+
+}
+
+.project-card-content p{
+
+color:var(--text-light);
+
+margin-bottom:20px;
+
+}
+
+
+/* ========================================= */
+/* PROGRESS */
+/* ========================================= */
+
+.progress-bar{
+
+width:100%;
+
+height:12px;
+
+background:var(--light-gray);
+
+border-radius:30px;
+
+overflow:hidden;
+
+margin-bottom:20px;
+
+}
+
+.progress-fill{
+
+height:100%;
+
+background:var(--primary-gradient);
+
+border-radius:30px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:12px;
+
+font-weight:600;
+
+color:var(--white);
+
+}
+
+
+/* ========================================= */
+/* ACTIVITY */
+/* ========================================= */
+
+.activity-list{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.activity-item{
+
+display:flex;
+
+align-items:flex-start;
+
+gap:15px;
+
+padding:20px;
+
+background:var(--white);
+
+border-radius:15px;
+
+box-shadow:var(--shadow-sm);
+
+}
+
+.activity-item i{
+
+width:50px;
+
+height:50px;
+
+border-radius:50%;
+
+background:var(--primary-color);
+
+color:var(--white);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:18px;
+
+flex-shrink:0;
+
+}
+
+.activity-item h3{
+
+font-size:18px;
+
+margin-bottom:5px;
+
+}
+
+.activity-item p{
+
+font-size:14px;
+
+color:var(--text-light);
+
+line-height:1.7;
+
+}
+
+.activity-item span{
+
+font-size:13px;
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* CHART SECTION */
+/* ========================================= */
+
+.admin-chart{
+
+background:var(--white);
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:var(--shadow-md);
+
+margin-top:40px;
+
+}
+
+.chart-placeholder{
+
+height:350px;
+
+border-radius:15px;
+
+background:var(--light-color);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:18px;
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* NOTIFICATIONS */
+/* ========================================= */
+
+.admin-notifications{
+
+margin-top:40px;
+
+}
+
+.notification-item{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:18px 20px;
+
+background:var(--white);
+
+border-radius:15px;
+
+box-shadow:var(--shadow-sm);
+
+margin-bottom:15px;
+
+}
+
+.notification-left{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.notification-left i{
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+background:var(--primary-color);
+
+color:var(--white);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+@media(max-width:1200px){
+
+.admin-stats{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+.admin-project-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+}
+
+
+@media(max-width:991px){
+
+.admin-sidebar{
+
+left:-100%;
+
+}
+
+.admin-sidebar.active{
+
+left:0;
+
+}
+
+.admin-main{
+
+margin-left:0;
+
+width:100%;
+
+padding:20px;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.admin-stats{
+
+grid-template-columns:1fr;
+
+}
+
+.admin-project-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.admin-topbar{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.admin-table-section{
+
+overflow-x:auto;
+
+}
+
+.admin-table{
+
+min-width:800px;
+
+}
+
+}
+
+
+@media(max-width:576px){
+
+.admin-main{
+
+padding:15px;
+
+}
+
+.admin-stat-card{
+
+padding:25px;
+
+}
+
+.activity-item{
+
+flex-direction:column;
+
+}
+
+}
+
+
+/* ========================================= */
+/* END OF ADMIN.CSS */
+/* ========================================= */

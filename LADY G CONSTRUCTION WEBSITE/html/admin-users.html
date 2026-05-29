@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <title>LADY G Construction</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- ADMIN USERS CSS -->
+    <link rel="stylesheet" href="../css/admin-users.css">
+
+    <!-- AUTH CSS -->
+    <link rel="stylesheet" href="../css/auth.css">
+
+    <!-- DASHBOARD CSS -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <!-- ADMIN CSS -->
+    <link rel="stylesheet" href="../css/admin.css">
+
+    <!-- DARK MODE CSS -->
+    <link rel="stylesheet" href="../css/darkmode.css">
+
+</head>
+</body>
+
+
+<!-- ======================================== -->
+<!-- ADMIN USERS LAYOUT -->
+<!-- ======================================== -->
+
+<section class="admin-users-layout">
+
+
+    <!-- ======================================== -->
+    <!-- SIDEBAR -->
+    <!-- ======================================== -->
+
+    <aside class="admin-sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="admin-logo">
+
+            <div class="modern-logo">
+
+                <span>L</span>
+
+            </div>
+
+            <h2>
+                Admin Panel
+            </h2>
+
+        </div>
+
+
+        <!-- MENU -->
+
+        <ul class="admin-menu">
+
+
+            <li>
+
+                <a href="../html/dashboard.html">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="../images/Projects/Industrial Site.avif">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    Projects
+
+                </a>
+
+            </li>
+
+
+            <li class="active">
+
+                <a href="#">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    Users
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    Messages
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                    Quotations
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="#">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Appointments
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="../html/settings.html">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    Settings
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- ======================================== -->
+    <!-- MAIN CONTENT -->
+    <!-- ======================================== -->
+
+    <main class="admin-main">
+
+
+        <!-- ======================================== -->
+        <!-- TOPBAR -->
+        <!-- ======================================== -->
+
+        <div class="admin-topbar">
+
+
+            <!-- SEARCH -->
+
+            <div class="admin-search">
+
+                <input type="text"
+                    placeholder="Search users...">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </div>
+
+
+            <!-- BUTTON -->
+
+            <button class="btn btn-primary">
+
+                Add New User
+
+            </button>
+
+        </div>
+
+
+        <!-- ======================================== -->
+        <!-- USER STATISTICS -->
+        <!-- ======================================== -->
+
+        <section class="admin-stats">
+
+
+            <!-- CARD -->
+
+            <div class="admin-stat-card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2 class="counter"
+                    data-target="600">
+
+                    0
+
+                </h2>
+
+                <p>
+                    Total Users
+                </p>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="admin-stat-card">
+
+                <i class="fa-solid fa-user-check"></i>
+
+                <h2 class="counter"
+                    data-target="520">
+
+                    0
+
+                </h2>
+
+                <p>
+                    Active Users
+                </p>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="admin-stat-card">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <h2 class="counter"
+                    data-target="80">
+
+                    0
+
+                </h2>
+
+                <p>
+                    New Registrations
+                </p>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="admin-stat-card">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <h2 class="counter"
+                    data-target="12">
+
+                    0
+
+                </h2>
+
+                <p>
+                    Admins
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- FILTERS -->
+        <!-- ======================================== -->
+
+        <section class="user-filters">
+
+            <button class="active-filter">
+
+                All Users
+
+            </button>
+
+            <button>
+
+                Clients
+
+            </button>
+
+            <button>
+
+                Engineers
+
+            </button>
+
+            <button>
+
+                Admins
+
+            </button>
+
+            <button>
+
+                Active
+
+            </button>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- USERS TABLE -->
+        <!-- ======================================== -->
+
+        <section class="users-table-section section">
+
+            <div class="table-responsive">
+
+                <table class="users-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                User
+                            </th>
+
+                            <th>
+                                Role
+                            </th>
+
+                            <th>
+                                Email
+                            </th>
+
+                            <th>
+                                Phone
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Joined
+                            </th>
+
+                            <th>
+                                Actions
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+
+                        <!-- USER -->
+
+                        <tr>
+
+                            <td>
+
+                                <div class="table-user">
+
+                                    <img src="../images/team/team1.jpg"
+                                        alt="User">
+
+                                    <div>
+
+                                        <h4>
+                                            Michael Johnson
+                                        </h4>
+
+                                        <span>
+                                            ID: USR-1001
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="role admin-role">
+
+                                    Admin
+
+                                </span>
+
+                            </td>
+
+                            <td>
+                                admin@ladygconstruction.com
+                            </td>
+
+                            <td>
+                                +234 800 123 4567
+                            </td>
+
+                            <td>
+
+                                <span class="status active-status">
+
+                                    Active
+
+                                </span>
+
+                            </td>
+
+                            <td>
+                                Jan 10, 2026
+                            </td>
+
+                            <td>
+
+                                <div class="table-actions">
+
+                                    <button>
+
+                                        <i class="fa-solid fa-eye"></i>
+
+                                    </button>
+
+                                    <button>
+
+                                        <i class="fa-solid fa-pen"></i>
+
+                                    </button>
+
+                                    <button>
+
+                                        <i class="fa-solid fa-trash"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                        <!-- USER -->
+
+                        <tr>
+
+                            <td>
+
+                                <div class="table-user">
+
+                                    <img src="../images/testimonials/client1.jpg"
+                                        alt="User">
+
+                                    <div>
+
+                                        <h4>
+                                            David Wilson
+                                        </h4>
+
+                                        <span>
+                                            ID: USR-1002
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+                            <td>
+
+                                <span class="role client-role">
+
+                                    Client
+
+                                </span>
+
+                            </td>
+
+                            <td>
+                                david@email.com
+                            </td>
+
+                            <td>
+                                +234 801 456 7890
+                            </td>
+
+                            <td>
+
+                                <span class="status active-status">
+
+                                    Active
+
+                                </span>
+
+                            </td>
+
+                            <td>
+                                Feb 18, 2026
+                            </td>
+
+                            <td>
+
+                                <div class="table-actions">
+
+                                    <button>
+
+                                        <i class="fa-solid fa-eye"></i>
+
+                                    </button>
+
+                                    <button>
+
+                                        <i class="fa-solid fa-pen"></i>
+
+                                    </button>
+
+                                    <button>
+
+                                        <i class="fa-solid fa-trash"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================== -->
+        <!-- USER CARDS -->
+        <!-- ======================================== -->
+
+        <section class="admin-users-grid section">
+
+
+            <!-- CARD -->
+
+            <div class="user-card">
+
+                <div class="user-card-header">
+
+                    <img src="../images/team/team2.jpg"
+                        alt="User">
+
+                    <span class="role engineer-role">
+
+                        Engineer
+
+                    </span>
+
+                </div>
+
+                <div class="user-card-content">
+
+                    <h3>
+                        Sarah Williams
+                    </h3>
+
+                    <p>
+                        Senior Architect
+                    </p>
+
+                    <div class="user-details">
+
+                        <span>
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            sarah@email.com
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            +234 802 222 3333
+
+                        </span>
+
+                    </div>
+
+                    <div class="user-buttons">
+
+                        <button class="btn btn-primary">
+
+                            View Profile
+
+                        </button>
+
+                        <button class="btn btn-secondary">
+
+                            Message
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD -->
+
+            <div class="user-card">
+
+                <div class="user-card-header">
+
+                    <img src="../images/team/team3.jpg"
+                        alt="User">
+
+                    <span class="role client-role">
+
+                        Client
+
+                    </span>
+
+                </div>
+
+                <div class="user-card-content">
+
+                    <h3>
+                        Jessica Brown
+                    </h3>
+
+                    <p>
+                        Property Investor
+                    </p>
+
+                    <div class="user-details">
+
+                        <span>
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            jessica@email.com
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            +234 803 444 5555
+
+                        </span>
+
+                    </div>
+
+                    <div class="user-buttons">
+
+                        <button class="btn btn-primary">
+
+                            View Profile
+
+                        </button>
+
+                        <button class="btn btn-secondary">
+
+                            Message
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        
+        
+         <!-- ======================================== -->
+        <!-- RECENT ACTIVITY -->
+        <!-- ======================================== -->
+        <section class="user-activity section">
+
+            <div class="section-title">
+
+                <h2>
+                    Recent User Activities
+                </h2>
+
+            </div>
+
+            <div class="activity-list">
+
+
+                <!-- ACTIVITY -->
+
+                <div class="activity-item">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    <div>
+
+                        <h3>
+                            New User Registered
+                        </h3>
+
+                        <p>
+                            Michael James created a new account.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        1h ago
+                    </span>
+
+                </div>
+
+
+                <!-- ACTIVITY -->
+
+                <div class="activity-item">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <div>
+
+                        <h3>
+                            User Verified
+                        </h3>
+
+                        <p>
+                            David Wilson account verification completed.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        3h ago
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</section>
+</body>
+</html>

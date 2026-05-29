@@ -1,0 +1,859 @@
+/* ========================================= */
+/* LOGIN PAGE */
+/* ========================================= */
+
+.login-page{
+
+min-height:100vh;
+
+padding:120px 8%;
+
+background:#f8fafc;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+
+/* ========================================= */
+/* LOGIN CONTAINER */
+/* ========================================= */
+
+.login-container{
+
+width:100%;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+background:#fff;
+
+border-radius:40px;
+
+overflow:hidden;
+
+box-shadow:
+0 20px 60px rgba(0,0,0,0.08);
+
+}
+
+
+/* ========================================= */
+/* LEFT SIDE */
+/* ========================================= */
+
+.login-left{
+
+position:relative;
+
+padding:80px 60px;
+
+background:
+linear-gradient(
+rgba(15,23,42,0.88),
+rgba(15,23,42,0.88)
+),
+url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1400&auto=format&fit=crop");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+
+align-items:center;
+
+overflow:hidden;
+
+}
+
+
+/* OVERLAY */
+
+.login-overlay{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,0.2);
+
+}
+
+
+/* CONTENT */
+
+.login-content{
+
+position:relative;
+
+z-index:2;
+
+color:#fff;
+
+}
+
+
+/* TITLE */
+
+.login-content h1{
+
+font-size:65px;
+
+margin-bottom:25px;
+
+line-height:1.2;
+
+}
+
+
+/* TEXT */
+
+.login-content p{
+
+font-size:18px;
+
+line-height:2;
+
+color:#e2e8f0;
+
+margin-bottom:40px;
+
+}
+
+
+/* FEATURES */
+
+.login-features{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+
+/* FEATURE */
+
+.login-feature{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+font-size:17px;
+
+color:#fff;
+
+}
+
+
+/* ICON */
+
+.login-feature i{
+
+width:55px;
+height:55px;
+
+border-radius:50%;
+
+background:#f4b400;
+
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+font-size:22px;
+
+color:#fff;
+
+flex-shrink:0;
+
+}
+
+
+/* ========================================= */
+/* RIGHT SIDE */
+/* ========================================= */
+
+.login-right{
+
+padding:80px 60px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+}
+
+
+/* LOGO */
+
+.login-logo{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+margin-bottom:50px;
+
+}
+
+
+/* MODERN LOGO */
+
+.modern-logo{
+
+width:70px;
+height:70px;
+
+background:#f4b400;
+
+border-radius:20px;
+
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+box-shadow:
+0 15px 35px rgba(244,180,0,0.3);
+
+}
+
+
+/* LOGO TEXT */
+
+.modern-logo span{
+
+font-size:36px;
+
+font-weight:700;
+
+color:#fff;
+
+}
+
+
+/* BRAND */
+
+.login-logo h2{
+
+font-size:32px;
+
+color:#0f172a;
+
+}
+
+
+/* HEADER */
+
+.login-header{
+
+margin-bottom:40px;
+
+}
+
+
+/* TITLE */
+
+.login-header h2{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+color:#0f172a;
+
+}
+
+
+/* TEXT */
+
+.login-header p{
+
+font-size:17px;
+
+line-height:1.8;
+
+color:#64748b;
+
+}
+
+
+/* ========================================= */
+/* FORM */
+/* ========================================= */
+
+.login-form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+
+/* INPUT GROUP */
+
+.input-group{
+
+width:100%;
+
+}
+
+
+/* LABEL */
+
+.input-group label{
+
+display:block;
+
+margin-bottom:12px;
+
+font-size:16px;
+
+font-weight:600;
+
+color:#0f172a;
+
+}
+
+
+/* ICON INPUT */
+
+.input-icon{
+
+position:relative;
+
+}
+
+
+/* ICON */
+
+.input-icon i{
+
+position:absolute;
+
+top:50%;
+left:20px;
+
+transform:translateY(-50%);
+
+font-size:18px;
+
+color:#94a3b8;
+
+}
+
+
+/* INPUT */
+
+.input-icon input{
+
+width:100%;
+
+height:60px;
+
+padding-left:60px;
+padding-right:20px;
+
+border:1px solid #e2e8f0;
+
+border-radius:15px;
+
+background:#f8fafc;
+
+font-size:16px;
+
+outline:none;
+
+transition:0.3s ease;
+
+}
+
+
+/* FOCUS */
+
+.input-icon input:focus{
+
+border-color:#f4b400;
+
+background:#fff;
+
+box-shadow:
+0 0 0 4px rgba(244,180,0,0.1);
+
+}
+
+
+/* ========================================= */
+/* REMEMBER */
+/* ========================================= */
+
+.remember-section{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+font-size:15px;
+
+}
+
+
+/* LABEL */
+
+.remember-section label{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+color:#64748b;
+
+}
+
+
+/* LINK */
+
+.remember-section a{
+
+color:#f4b400;
+
+font-weight:600;
+
+}
+
+
+/* ========================================= */
+/* BUTTON */
+/* ========================================= */
+
+.login-btn{
+
+width:100%;
+
+height:60px;
+
+border:none;
+
+border-radius:15px;
+
+background:#f4b400;
+
+color:#fff;
+
+font-size:17px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:0.4s ease;
+
+box-shadow:
+0 15px 35px rgba(244,180,0,0.3);
+
+}
+
+
+/* HOVER */
+
+.login-btn:hover{
+
+transform:translateY(-5px);
+
+background:#e0a800;
+
+}
+
+
+/* ========================================= */
+/* DIVIDER */
+/* ========================================= */
+
+.login-divider{
+
+position:relative;
+
+text-align:center;
+
+margin:10px 0;
+
+}
+
+.login-divider::before{
+
+content:"";
+
+position:absolute;
+
+top:50%;
+left:0;
+
+width:100%;
+height:1px;
+
+background:#e2e8f0;
+
+}
+
+
+/* TEXT */
+
+.login-divider span{
+
+position:relative;
+
+padding:0 20px;
+
+background:#fff;
+
+color:#94a3b8;
+
+font-size:15px;
+
+}
+
+
+/* ========================================= */
+/* SOCIAL LOGIN */
+/* ========================================= */
+
+.social-login{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+
+/* SOCIAL BUTTON */
+
+.social-btn{
+
+height:58px;
+
+border:none;
+
+border-radius:15px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+gap:15px;
+
+transition:0.3s ease;
+
+}
+
+
+/* GOOGLE */
+
+.google-btn{
+
+background:#fff;
+
+border:1px solid #e2e8f0;
+
+color:#0f172a;
+
+}
+
+
+/* FACEBOOK */
+
+.facebook-btn{
+
+background:#1877f2;
+
+color:#fff;
+
+}
+
+
+/* HOVER */
+
+.social-btn:hover{
+
+transform:translateY(-4px);
+
+}
+
+
+/* ========================================= */
+/* REGISTER */
+/* ========================================= */
+
+.register-link{
+
+text-align:center;
+
+margin-top:10px;
+
+}
+
+
+/* TEXT */
+
+.register-link p{
+
+color:#64748b;
+
+font-size:16px;
+
+}
+
+
+/* LINK */
+
+.register-link a{
+
+color:#f4b400;
+
+font-weight:600;
+
+}
+
+
+/* ========================================= */
+/* HELP SECTION */
+/* ========================================= */
+
+.login-help-section{
+
+padding:120px 8%;
+
+background:#fff;
+
+}
+
+
+/* GRID */
+
+.help-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:35px;
+
+}
+
+
+/* CARD */
+
+.help-card{
+
+background:#f8fafc;
+
+padding:45px 35px;
+
+border-radius:30px;
+
+text-align:center;
+
+transition:0.4s ease;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,0.06);
+
+}
+
+
+/* HOVER */
+
+.help-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 20px 45px rgba(0,0,0,0.12);
+
+}
+
+
+/* ICON */
+
+.help-card i{
+
+font-size:55px;
+
+color:#f4b400;
+
+margin-bottom:25px;
+
+}
+
+
+/* TITLE */
+
+.help-card h3{
+
+font-size:28px;
+
+margin-bottom:20px;
+
+color:#0f172a;
+
+}
+
+
+/* TEXT */
+
+.help-card p{
+
+font-size:16px;
+
+line-height:1.9;
+
+color:#64748b;
+
+}
+
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+@media(max-width:1100px){
+
+.login-container{
+
+grid-template-columns:1fr;
+
+}
+
+.login-left{
+
+min-height:500px;
+
+}
+
+.help-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.login-page,
+.login-help-section{
+
+padding:100px 5%;
+
+}
+
+.login-left,
+.login-right{
+
+padding:50px 30px;
+
+}
+
+.login-content h1{
+
+font-size:42px;
+
+}
+
+.login-header h2{
+
+font-size:34px;
+
+}
+
+.login-logo h2{
+
+font-size:24px;
+
+}
+
+.modern-logo{
+
+width:60px;
+height:60px;
+
+}
+
+.modern-logo span{
+
+font-size:28px;
+
+}
+
+.remember-section{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+}
+
+
+@media(max-width:480px){
+
+.login-content h1{
+
+font-size:34px;
+
+}
+
+.login-header h2{
+
+font-size:28px;
+
+}
+
+.help-card{
+
+padding:35px 25px;
+
+}
+
+}

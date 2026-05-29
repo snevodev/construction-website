@@ -1,0 +1,859 @@
+/* ========================================= */
+/* ANIMATIONS.CSS */
+/* ADVANCED WEBSITE ANIMATIONS */
+/* LADY G CONSTRUCTION WEBSITE */
+/* ========================================= */
+
+
+/* ========================================= */
+/* FADE IN */
+/* ========================================= */
+
+@keyframes fadeIn{
+
+0%{
+
+opacity:0;
+
+}
+
+100%{
+
+opacity:1;
+
+}
+
+}
+
+
+/* ========================================= */
+/* FADE UP */
+/* ========================================= */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ========================================= */
+/* FADE DOWN */
+/* ========================================= */
+
+@keyframes fadeDown{
+
+0%{
+
+opacity:0;
+
+transform:translateY(-50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ========================================= */
+/* FADE LEFT */
+/* ========================================= */
+
+@keyframes fadeLeft{
+
+0%{
+
+opacity:0;
+
+transform:translateX(-50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+/* ========================================= */
+/* FADE RIGHT */
+/* ========================================= */
+
+@keyframes fadeRight{
+
+0%{
+
+opacity:0;
+
+transform:translateX(50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+/* ========================================= */
+/* ZOOM IN */
+/* ========================================= */
+
+@keyframes zoomIn{
+
+0%{
+
+opacity:0;
+
+transform:scale(0.8);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ========================================= */
+/* ROTATE */
+/* ========================================= */
+
+@keyframes rotate{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+/* ========================================= */
+/* FLOAT */
+/* ========================================= */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+
+/* ========================================= */
+/* PULSE */
+/* ========================================= */
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ========================================= */
+/* BOUNCE */
+/* ========================================= */
+
+@keyframes bounce{
+
+0%,
+100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+
+/* ========================================= */
+/* SLIDE IN TOP */
+/* ========================================= */
+
+@keyframes slideTop{
+
+0%{
+
+opacity:0;
+
+transform:translateY(100px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ========================================= */
+/* SLIDE IN BOTTOM */
+/* ========================================= */
+
+@keyframes slideBottom{
+
+0%{
+
+opacity:0;
+
+transform:translateY(-100px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ========================================= */
+/* TEXT GLOW */
+/* ========================================= */
+
+@keyframes glow{
+
+0%{
+
+text-shadow:0 0 5px rgba(255,255,255,0.3);
+
+}
+
+50%{
+
+text-shadow:
+0 0 20px rgba(244,180,0,0.9);
+
+}
+
+100%{
+
+text-shadow:0 0 5px rgba(255,255,255,0.3);
+
+}
+
+}
+
+
+/* ========================================= */
+/* SPIN */
+/* ========================================= */
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+/* ========================================= */
+/* WAVE */
+/* ========================================= */
+
+@keyframes wave{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+25%{
+
+transform:rotate(10deg);
+
+}
+
+50%{
+
+transform:rotate(0deg);
+
+}
+
+75%{
+
+transform:rotate(-10deg);
+
+}
+
+100%{
+
+transform:rotate(0deg);
+
+}
+
+}
+
+
+/* ========================================= */
+/* REVEAL ANIMATION */
+/* ========================================= */
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:all 1s ease;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+/* ========================================= */
+/* HERO CONTENT ANIMATION */
+/* ========================================= */
+
+.hero-content h1{
+
+animation:
+fadeDown 1.2s ease;
+
+}
+
+.hero-content p{
+
+animation:
+fadeUp 1.5s ease;
+
+}
+
+.hero-buttons{
+
+animation:
+zoomIn 1.8s ease;
+
+}
+
+.hero-stats{
+
+animation:
+fadeUp 2s ease;
+
+}
+
+
+/* ========================================= */
+/* FLOATING EFFECT */
+/* ========================================= */
+
+.float{
+
+animation:
+float 4s ease-in-out infinite;
+
+}
+
+
+/* ========================================= */
+/* PULSE EFFECT */
+/* ========================================= */
+
+.pulse{
+
+animation:
+pulse 2s infinite;
+
+}
+
+
+/* ========================================= */
+/* BOUNCE EFFECT */
+/* ========================================= */
+
+.bounce{
+
+animation:
+bounce 2s infinite;
+
+}
+
+
+/* ========================================= */
+/* SPINNING ELEMENT */
+/* ========================================= */
+
+.spin{
+
+animation:
+spin 2s linear infinite;
+
+}
+
+
+/* ========================================= */
+/* GLOW EFFECT */
+/* ========================================= */
+
+.glow{
+
+animation:
+glow 2s infinite;
+
+}
+
+
+/* ========================================= */
+/* HOVER ANIMATIONS */
+/* ========================================= */
+
+.service-card,
+.project-card,
+.team-card,
+.testimonial-card,
+.stat-box{
+
+transition:
+transform 0.4s ease,
+box-shadow 0.4s ease;
+
+}
+
+.service-card:hover,
+.project-card:hover,
+.team-card:hover,
+.testimonial-card:hover,
+.stat-box:hover{
+
+transform:translateY(-12px);
+
+box-shadow:var(--shadow-xl);
+
+}
+
+
+/* ========================================= */
+/* BUTTON HOVER */
+/* ========================================= */
+
+.btn{
+
+transition:
+all 0.4s ease;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+
+/* ========================================= */
+/* IMAGE HOVER */
+/* ========================================= */
+
+.project-image img,
+.service-card img,
+.about-image img{
+
+transition:
+transform 0.8s ease;
+
+}
+
+.project-card:hover img,
+.service-card:hover img,
+.about-image:hover img{
+
+transform:scale(1.1);
+
+}
+
+
+/* ========================================= */
+/* NAVBAR LINK HOVER */
+/* ========================================= */
+
+.nav-links li a{
+
+transition:
+color 0.3s ease;
+
+}
+
+
+/* ========================================= */
+/* SOCIAL ICON HOVER */
+/* ========================================= */
+
+.team-socials a,
+.footer-socials a{
+
+transition:
+all 0.4s ease;
+
+}
+
+.team-socials a:hover,
+.footer-socials a:hover{
+
+transform:translateY(-8px)
+rotate(360deg);
+
+}
+
+
+/* ========================================= */
+/* LOADER */
+/* ========================================= */
+
+.loader{
+
+width:60px;
+
+height:60px;
+
+border:
+6px solid rgba(255,255,255,0.2);
+
+border-top:
+6px solid var(--primary-color);
+
+border-radius:50%;
+
+animation:
+spin 1s linear infinite;
+
+}
+
+
+/* ========================================= */
+/* PAGE TRANSITION */
+/* ========================================= */
+
+body.loaded{
+
+animation:
+fadeIn 1s ease;
+
+}
+
+
+/* ========================================= */
+/* SCROLL INDICATOR */
+/* ========================================= */
+
+.scroll-indicator{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:4px;
+
+background:var(--primary-color);
+
+z-index:9999;
+
+width:0%;
+
+}
+
+
+/* ========================================= */
+/* MODAL ANIMATION */
+/* ========================================= */
+
+.modal{
+
+opacity:0;
+
+visibility:hidden;
+
+transform:scale(0.8);
+
+transition:all 0.4s ease;
+
+}
+
+.modal.active{
+
+opacity:1;
+
+visibility:visible;
+
+transform:scale(1);
+
+}
+
+
+/* ========================================= */
+/* DROPDOWN ANIMATION */
+/* ========================================= */
+
+.dropdown-menu{
+
+opacity:0;
+
+visibility:hidden;
+
+transform:translateY(20px);
+
+transition:all 0.4s ease;
+
+}
+
+.dropdown:hover .dropdown-menu{
+
+opacity:1;
+
+visibility:visible;
+
+transform:translateY(0);
+
+}
+
+
+/* ========================================= */
+/* FAQ ANIMATION */
+/* ========================================= */
+
+.faq-answer{
+
+max-height:0;
+
+overflow:hidden;
+
+transition:max-height 0.5s ease;
+
+}
+
+.faq-item.active .faq-answer{
+
+max-height:300px;
+
+}
+
+
+/* ========================================= */
+/* PROGRESS BAR */
+/* ========================================= */
+
+.progress-fill{
+
+animation:
+progressFill 2s ease forwards;
+
+}
+
+@keyframes progressFill{
+
+0%{
+
+width:0;
+
+}
+
+100%{
+
+width:100%;
+
+}
+
+}
+
+
+/* ========================================= */
+/* COUNTER ANIMATION */
+/* ========================================= */
+
+.counter{
+
+animation:
+fadeUp 1.5s ease;
+
+}
+
+
+/* ========================================= */
+/* TEXT SLIDE */
+/* ========================================= */
+
+.text-slide{
+
+overflow:hidden;
+
+}
+
+.text-slide span{
+
+display:inline-block;
+
+animation:
+slideTop 1s ease;
+
+}
+
+
+/* ========================================= */
+/* SHIMMER EFFECT */
+/* ========================================= */
+
+.shimmer{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.shimmer::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:100%;
+
+background:
+linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,0.4),
+transparent
+);
+
+animation:
+shimmer 2s infinite;
+
+}
+
+@keyframes shimmer{
+
+100%{
+
+left:100%;
+
+}
+
+}
+
+
+/* ========================================= */
+/* BACK TO TOP */
+/* ========================================= */
+
+.back-to-top{
+
+animation:
+bounce 2s infinite;
+
+}
+
+
+/* ========================================= */
+/* END OF ANIMATIONS.CSS */
+/* ========================================= */

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TITLE -->
+    <title>LADY G Construction</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- SETTINGS CSS -->
+    <link rel="stylesheet" href="../css/settings.css">
+
+    <!-- ADMIN PROJECTS CSS -->
+    <link rel="stylesheet" href="../css/admin-projects.css">
+
+    <!-- AUTH CSS -->
+    <link rel="stylesheet" href="../css/auth.css">
+
+    <!-- DASHBOARD CSS -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <!-- ADMIN CSS -->
+    <link rel="stylesheet" href="../css/admin.css">
+
+    <!-- DARK MODE CSS -->
+    <link rel="stylesheet" href="../css/darkmode.css">
+
+</head>
+<body>
+
+<!-- SETTINGS LAYOUT -->
+<section class="settings-layout">
+
+
+   <!-- SETTINGS SIDEBAR -->
+    <aside class="settings-sidebar">
+
+        <h2>
+            Settings
+        </h2>
+
+        <ul class="settings-menu">
+
+            <li class="active">
+
+                <a href="#profile-settings">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile Settings
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#security-settings">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Security
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#notification-settings">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    Notifications
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#theme-settings">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                    Appearance
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#project-settings">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    Project Settings
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- SETTINGS CONTENT -->
+    <div class="settings-content">
+
+
+       <!-- PROFILE SETTINGS -->
+        <section id="profile-settings"
+            class="settings-card">
+
+            <h2>
+                Profile Settings
+            </h2>
+
+            <form class="settings-form">
+
+
+                <!-- PROFILE IMAGE -->
+
+                <div class="profile-upload">
+
+                    <img src="../images/team/team1.jpg"
+                        alt="Admin Profile">
+
+                    <button type="button"
+                        class="btn btn-secondary">
+
+                        Upload New Photo
+
+                    </button>
+
+                </div>
+
+
+                <!-- NAME -->
+
+                <div class="input-group">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                        value="Michael Johnson">
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="input-group">
+
+                    <label>Email Address</label>
+
+                    <input type="email"
+                        value="admin@ladygconstruction.com">
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="input-group">
+
+                    <label>Phone Number</label>
+
+                    <input type="tel"
+                        value="+234 800 123 4567">
+
+                </div>
+
+
+                <!-- POSITION -->
+
+                <div class="input-group">
+
+                    <label>Position</label>
+
+                    <input type="text"
+                        value="Administrator">
+
+                </div>
+
+
+                <!-- BUTTON -->
+
+                <button type="submit"
+                    class="btn btn-primary">
+
+                    Save Changes
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- SECURITY SETTINGS -->
+        <section id="security-settings"
+            class="settings-card">
+
+            <h2>
+                Security Settings
+            </h2>
+
+            <form class="settings-form">
+
+
+                <!-- CURRENT PASSWORD -->
+
+                <div class="input-group">
+
+                    <label>Current Password</label>
+
+                    <input type="password"
+                        placeholder="Enter current password">
+
+                </div>
+
+
+                <!-- NEW PASSWORD -->
+
+                <div class="input-group">
+
+                    <label>New Password</label>
+
+                    <input type="password"
+                        placeholder="Enter new password">
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="input-group">
+
+                    <label>Confirm Password</label>
+
+                    <input type="password"
+                        placeholder="Confirm new password">
+
+                </div>
+
+
+                <!-- TWO FACTOR -->
+
+                <div class="toggle-setting">
+
+                    <div>
+
+                        <h3>
+                            Two-Factor Authentication
+                        </h3>
+
+                        <p>
+                            Add an extra layer of security.
+                        </p>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox">
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- BUTTON -->
+
+                <button type="submit"
+                    class="btn btn-primary">
+
+                    Update Security
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- NOTIFICATION SETTINGS -->
+        <section id="notification-settings"
+            class="settings-card">
+
+            <h2>
+                Notification Settings
+            </h2>
+
+            <div class="notification-settings">
+
+
+                <!-- ITEM -->
+
+                <div class="toggle-setting">
+
+                    <div>
+
+                        <h3>
+                            Email Notifications
+                        </h3>
+
+                        <p>
+                            Receive updates through email.
+                        </p>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox"
+                            checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- ITEM -->
+
+                <div class="toggle-setting">
+
+                    <div>
+
+                        <h3>
+                            Project Alerts
+                        </h3>
+
+                        <p>
+                            Get notified about project updates.
+                        </p>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox"
+                            checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- ITEM -->
+
+                <div class="toggle-setting">
+
+                    <div>
+
+                        <h3>
+                            Appointment Reminders
+                        </h3>
+
+                        <p>
+                            Receive meeting reminders.
+                        </p>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox">
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- THEME SETTINGS -->
+
+        <section id="theme-settings"
+            class="settings-card">
+
+            <h2>
+                Theme Settings
+            </h2>
+
+            <div class="theme-options">
+
+
+                <!-- LIGHT MODE -->
+
+                <div class="theme-card active-theme">
+
+                    <i class="fa-solid fa-sun"></i>
+
+                    <h3>
+                        Light Mode
+                    </h3>
+
+                </div>
+
+
+                <!-- DARK MODE -->
+
+                <div class="theme-card">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                    <h3>
+                        Dark Mode
+                    </h3>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="theme-card">
+
+                    <i class="fa-solid fa-desktop"></i>
+
+                    <h3>
+                        System Default
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT SETTINGS -->
+
+        <section id="project-settings"
+            class="settings-card">
+
+            <h2>
+                Project Settings
+            </h2>
+
+            <form class="settings-form">
+
+
+                <!-- PROJECT LIMIT -->
+
+                <div class="input-group">
+
+                    <label>
+                        Maximum Active Projects
+                    </label>
+
+                    <input type="number"
+                        value="100">
+
+                </div>
+
+
+                <!-- DEFAULT STATUS -->
+
+                <div class="input-group">
+
+                    <label>
+                        Default Project Status
+                    </label>
+
+                    <select>
+
+                        <option>
+                            Ongoing
+                        </option>
+
+                        <option>
+                            Pending
+                        </option>
+
+                        <option>
+                            Completed
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- AUTO BACKUP -->
+
+                <div class="toggle-setting">
+
+                    <div>
+
+                        <h3>
+                            Automatic Backup
+                        </h3>
+
+                        <p>
+                            Automatically backup project data.
+                        </p>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox"
+                            checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- BUTTON -->
+
+                <button type="submit"
+                    class="btn btn-primary">
+
+                    Save Project Settings
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+</section>
+</body>
+</html>

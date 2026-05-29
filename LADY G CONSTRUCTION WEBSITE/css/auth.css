@@ -1,0 +1,756 @@
+/* ========================================= */
+/* AUTH.CSS */
+/* LOGIN • REGISTER • RESET PASSWORD */
+/* LADY G CONSTRUCTION WEBSITE */
+/* ========================================= */
+
+
+/* ========================================= */
+/* AUTH SECTION */
+/* ========================================= */
+
+.auth-section{
+
+min-height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:120px 20px;
+
+background:
+linear-gradient(
+rgba(0,0,0,0.7),
+rgba(0,0,0,0.7)
+),
+url("../images/auth/auth-bg.jpg")
+center/cover no-repeat;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+/* ========================================= */
+/* AUTH CONTAINER */
+/* ========================================= */
+
+.auth-container{
+
+width:100%;
+
+max-width:1200px;
+
+display:grid;
+
+grid-template-columns:
+repeat(2,1fr);
+
+background:var(--white);
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:var(--shadow-xl);
+
+}
+
+
+/* ========================================= */
+/* AUTH IMAGE */
+/* ========================================= */
+
+.auth-image{
+
+position:relative;
+
+height:100%;
+
+overflow:hidden;
+
+}
+
+.auth-image img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+.auth-overlay{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:
+linear-gradient(
+rgba(17,24,39,0.7),
+rgba(17,24,39,0.8)
+);
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+padding:40px;
+
+color:var(--white);
+
+}
+
+.auth-overlay h2{
+
+font-size:42px;
+
+margin-bottom:20px;
+
+color:var(--white);
+
+}
+
+.auth-overlay p{
+
+font-size:18px;
+
+line-height:1.8;
+
+max-width:500px;
+
+}
+
+
+/* ========================================= */
+/* AUTH FORM */
+/* ========================================= */
+
+.auth-form{
+
+padding:60px 50px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+}
+
+.auth-logo{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin-bottom:40px;
+
+}
+
+.auth-logo .modern-logo{
+
+width:60px;
+
+height:60px;
+
+font-size:26px;
+
+}
+
+.auth-logo-text h2{
+
+font-size:28px;
+
+font-weight:700;
+
+}
+
+.auth-logo-text p{
+
+font-size:13px;
+
+letter-spacing:2px;
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* AUTH TITLE */
+/* ========================================= */
+
+.auth-title{
+
+margin-bottom:35px;
+
+}
+
+.auth-title h1{
+
+font-size:38px;
+
+margin-bottom:10px;
+
+}
+
+.auth-title p{
+
+font-size:16px;
+
+color:var(--text-light);
+
+}
+
+
+/* ========================================= */
+/* INPUT BOX */
+/* ========================================= */
+
+.auth-input{
+
+position:relative;
+
+margin-bottom:25px;
+
+}
+
+.auth-input input{
+
+width:100%;
+
+height:60px;
+
+padding:0 20px 0 55px;
+
+border:1px solid var(--border-color);
+
+border-radius:12px;
+
+font-size:16px;
+
+transition:var(--transition-fast);
+
+background:var(--light-color);
+
+}
+
+.auth-input input:focus{
+
+border-color:var(--primary-color);
+
+background:var(--white);
+
+box-shadow:
+0 0 0 4px rgba(244,180,0,0.12);
+
+}
+
+.auth-input i{
+
+position:absolute;
+
+top:50%;
+
+left:20px;
+
+transform:translateY(-50%);
+
+font-size:18px;
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* PASSWORD TOGGLE */
+/* ========================================= */
+
+.password-toggle{
+
+position:absolute;
+
+right:20px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+cursor:pointer;
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* REMEMBER */
+/* ========================================= */
+
+.auth-options{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+margin-bottom:25px;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+}
+
+.remember-box{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.remember-box input{
+
+width:auto;
+
+}
+
+.auth-options a{
+
+font-size:15px;
+
+color:var(--primary-color);
+
+font-weight:600;
+
+}
+
+
+/* ========================================= */
+/* AUTH BUTTON */
+/* ========================================= */
+
+.auth-btn{
+
+width:100%;
+
+height:60px;
+
+border:none;
+
+border-radius:12px;
+
+background:var(--primary-gradient);
+
+color:var(--white);
+
+font-size:17px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:var(--transition-normal);
+
+margin-bottom:25px;
+
+}
+
+.auth-btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:var(--shadow-lg);
+
+}
+
+
+/* ========================================= */
+/* DIVIDER */
+/* ========================================= */
+
+.auth-divider{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin:25px 0;
+
+}
+
+.auth-divider::before,
+.auth-divider::after{
+
+content:"";
+
+flex:1;
+
+height:1px;
+
+background:var(--border-color);
+
+}
+
+.auth-divider span{
+
+font-size:14px;
+
+color:var(--gray);
+
+}
+
+
+/* ========================================= */
+/* SOCIAL LOGIN */
+/* ========================================= */
+
+.social-auth{
+
+display:grid;
+
+grid-template-columns:
+repeat(2,1fr);
+
+gap:15px;
+
+margin-bottom:30px;
+
+}
+
+.social-btn{
+
+height:55px;
+
+border:1px solid var(--border-color);
+
+border-radius:10px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+font-size:15px;
+
+font-weight:600;
+
+background:var(--white);
+
+cursor:pointer;
+
+transition:var(--transition-fast);
+
+}
+
+.social-btn:hover{
+
+background:var(--light-color);
+
+transform:translateY(-3px);
+
+}
+
+.social-btn i{
+
+font-size:20px;
+
+}
+
+
+/* ========================================= */
+/* AUTH FOOTER */
+/* ========================================= */
+
+.auth-footer{
+
+text-align:center;
+
+margin-top:20px;
+
+}
+
+.auth-footer p{
+
+font-size:15px;
+
+color:var(--text-light);
+
+}
+
+.auth-footer a{
+
+color:var(--primary-color);
+
+font-weight:600;
+
+}
+
+
+/* ========================================= */
+/* SUCCESS MESSAGE */
+/* ========================================= */
+
+.auth-success{
+
+padding:18px 20px;
+
+background:
+rgba(22,163,74,0.1);
+
+color:var(--success-color);
+
+border-left:
+5px solid var(--success-color);
+
+border-radius:10px;
+
+margin-bottom:25px;
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+}
+
+
+/* ========================================= */
+/* ERROR MESSAGE */
+/* ========================================= */
+
+.auth-error{
+
+padding:18px 20px;
+
+background:
+rgba(220,38,38,0.1);
+
+color:var(--danger-color);
+
+border-left:
+5px solid var(--danger-color);
+
+border-radius:10px;
+
+margin-bottom:25px;
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+}
+
+
+/* ========================================= */
+/* AUTH CHECKBOX */
+/* ========================================= */
+
+.custom-checkbox{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+cursor:pointer;
+
+font-size:15px;
+
+color:var(--text-light);
+
+}
+
+.custom-checkbox input{
+
+accent-color:var(--primary-color);
+
+}
+
+
+/* ========================================= */
+/* OTP BOX */
+/* ========================================= */
+
+.otp-container{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+margin-bottom:30px;
+
+}
+
+.otp-box{
+
+width:60px;
+
+height:60px;
+
+text-align:center;
+
+font-size:22px;
+
+font-weight:700;
+
+border:1px solid var(--border-color);
+
+border-radius:12px;
+
+transition:var(--transition-fast);
+
+}
+
+.otp-box:focus{
+
+border-color:var(--primary-color);
+
+box-shadow:
+0 0 0 4px rgba(244,180,0,0.15);
+
+}
+
+
+/* ========================================= */
+/* TERMS */
+/* ========================================= */
+
+.auth-terms{
+
+margin-top:20px;
+
+font-size:14px;
+
+line-height:1.8;
+
+color:var(--text-light);
+
+}
+
+.auth-terms a{
+
+color:var(--primary-color);
+
+font-weight:600;
+
+}
+
+
+/* ========================================= */
+/* AUTH ANIMATION */
+/* ========================================= */
+
+.auth-container{
+
+animation:
+fadeUp 1s ease;
+
+}
+
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+@media(max-width:991px){
+
+.auth-container{
+
+grid-template-columns:1fr;
+
+}
+
+.auth-image{
+
+display:none;
+
+}
+
+.auth-form{
+
+padding:50px 40px;
+
+}
+
+}
+
+
+@media(max-width:576px){
+
+.auth-form{
+
+padding:40px 25px;
+
+}
+
+.auth-title h1{
+
+font-size:30px;
+
+}
+
+.social-auth{
+
+grid-template-columns:1fr;
+
+}
+
+.otp-container{
+
+gap:10px;
+
+}
+
+.otp-box{
+
+width:50px;
+
+height:50px;
+
+}
+
+}
+
+
+/* ========================================= */
+/* END OF AUTH.CSS */
+/* ========================================= */

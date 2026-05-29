@@ -1,0 +1,760 @@
+/* ========================================= */
+/* RESPONSIVE.CSS */
+/* FULL RESPONSIVE DESIGN */
+/* LADY G CONSTRUCTION WEBSITE */
+/* ========================================= */
+
+
+/* ========================================= */
+/* LARGE DEVICES */
+/* MAX WIDTH 1200PX */
+/* ========================================= */
+
+@media(max-width:1200px){
+
+.hero-content h1{
+
+font-size:56px;
+
+}
+
+.services-grid,
+.projects-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+.team-grid{
+
+grid-template-columns:
+repeat(3,1fr);
+
+}
+
+}
+
+
+/* ========================================= */
+/* MEDIUM DEVICES */
+/* MAX WIDTH 991PX */
+/* ========================================= */
+
+@media(max-width:991px){
+
+/* ========================================= */
+/* HEADER */
+/* ========================================= */
+
+.header{
+
+padding:0 5%;
+
+}
+
+
+/* ========================================= */
+/* MOBILE MENU */
+/* ========================================= */
+
+#menu-btn{
+
+display:block;
+
+z-index:1001;
+
+}
+
+.navbar{
+
+position:fixed;
+
+top:0;
+
+right:-100%;
+
+width:300px;
+
+height:100vh;
+
+background:var(--white);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+flex-direction:column;
+
+transition:var(--transition-normal);
+
+box-shadow:var(--shadow-lg);
+
+}
+
+.navbar.active{
+
+right:0;
+
+}
+
+.nav-links{
+
+flex-direction:column;
+
+gap:25px;
+
+text-align:center;
+
+}
+
+.nav-links li a{
+
+font-size:20px;
+
+}
+
+
+/* ========================================= */
+/* HERO */
+/* ========================================= */
+
+.hero{
+
+padding:120px 20px;
+
+height:auto;
+
+min-height:100vh;
+
+}
+
+.hero-content h1{
+
+font-size:48px;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+}
+
+.hero-stats{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+/* ========================================= */
+/* ABOUT */
+/* ========================================= */
+
+.about-container{
+
+grid-template-columns:1fr;
+
+}
+
+.about-content{
+
+text-align:center;
+
+}
+
+
+/* ========================================= */
+/* SERVICES */
+/* ========================================= */
+
+.services-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+/* ========================================= */
+/* PROJECTS */
+/* ========================================= */
+
+.projects-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+/* ========================================= */
+/* TEAM */
+/* ========================================= */
+
+.team-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+/* ========================================= */
+/* TESTIMONIALS */
+/* ========================================= */
+
+.testimonial-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+/* ========================================= */
+/* CONTACT */
+/* ========================================= */
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+.footer-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+/* ========================================= */
+/* SECTION TITLE */
+/* ========================================= */
+
+.section-title h2{
+
+font-size:36px;
+
+}
+
+}
+
+
+/* ========================================= */
+/* TABLET DEVICES */
+/* MAX WIDTH 768PX */
+/* ========================================= */
+
+@media(max-width:768px){
+
+/* ========================================= */
+/* SECTION */
+/* ========================================= */
+
+.section{
+
+padding:80px 0;
+
+}
+
+
+/* ========================================= */
+/* HERO */
+/* ========================================= */
+
+.hero-content h1{
+
+font-size:40px;
+
+}
+
+.hero-content p{
+
+font-size:17px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.hero-stats{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* ABOUT */
+/* ========================================= */
+
+.mission-vision{
+
+grid-template-columns:1fr;
+
+}
+
+.why-choose{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* SERVICES */
+/* ========================================= */
+
+.services-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* PROJECTS */
+/* ========================================= */
+
+.projects-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* TEAM */
+/* ========================================= */
+
+.team-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* TESTIMONIALS */
+/* ========================================= */
+
+.testimonial-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+.footer-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+/* ========================================= */
+/* CONTACT */
+/* ========================================= */
+
+.contact-form{
+
+padding:30px 20px;
+
+}
+
+
+/* ========================================= */
+/* SECTION TITLE */
+/* ========================================= */
+
+.section-title h2{
+
+font-size:32px;
+
+}
+
+.section-title p{
+
+font-size:16px;
+
+}
+
+
+/* ========================================= */
+/* TABLE */
+/* ========================================= */
+
+table{
+
+min-width:700px;
+
+}
+
+
+/* ========================================= */
+/* DASHBOARD */
+/* ========================================= */
+
+.portal-sidebar,
+.admin-sidebar{
+
+left:-100%;
+
+position:fixed;
+
+top:0;
+
+width:280px;
+
+height:100vh;
+
+z-index:1000;
+
+transition:var(--transition-normal);
+
+}
+
+.portal-sidebar.active,
+.admin-sidebar.active{
+
+left:0;
+
+}
+
+.portal-main,
+.admin-main{
+
+margin-left:0;
+
+width:100%;
+
+padding:20px;
+
+}
+
+}
+
+
+/* ========================================= */
+/* MOBILE DEVICES */
+/* MAX WIDTH 576PX */
+/* ========================================= */
+
+@media(max-width:576px){
+
+/* ========================================= */
+/* HEADER */
+/* ========================================= */
+
+.header{
+
+height:75px;
+
+padding:0 20px;
+
+}
+
+
+/* ========================================= */
+/* LOGO */
+/* ========================================= */
+
+.logo-text h2{
+
+font-size:20px;
+
+}
+
+.logo-text p{
+
+font-size:10px;
+
+}
+
+
+/* ========================================= */
+/* HERO */
+/* ========================================= */
+
+.hero-content h1{
+
+font-size:34px;
+
+line-height:1.3;
+
+}
+
+.hero-content p{
+
+font-size:16px;
+
+}
+
+.hero-buttons .btn{
+
+width:100%;
+
+}
+
+
+/* ========================================= */
+/* STATS */
+/* ========================================= */
+
+.stat-box{
+
+padding:20px;
+
+}
+
+.stat-box h2{
+
+font-size:32px;
+
+}
+
+
+/* ========================================= */
+/* ABOUT */
+/* ========================================= */
+
+.about-content h3{
+
+font-size:30px;
+
+}
+
+
+/* ========================================= */
+/* SERVICE */
+/* ========================================= */
+
+.service-content{
+
+padding:20px;
+
+}
+
+
+/* ========================================= */
+/* PROJECT */
+/* ========================================= */
+
+.project-content{
+
+padding:20px;
+
+}
+
+
+/* ========================================= */
+/* TEAM */
+/* ========================================= */
+
+.team-image img{
+
+height:280px;
+
+}
+
+
+/* ========================================= */
+/* TESTIMONIAL */
+/* ========================================= */
+
+.testimonial-card{
+
+padding:30px 20px;
+
+}
+
+
+/* ========================================= */
+/* CONTACT */
+/* ========================================= */
+
+.contact-form{
+
+padding:25px 15px;
+
+}
+
+.info-item{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+.footer{
+
+padding:80px 20px 20px;
+
+}
+
+.newsletter{
+
+flex-direction:column;
+
+}
+
+.newsletter button{
+
+width:100%;
+
+}
+
+
+/* ========================================= */
+/* BUTTON */
+/* ========================================= */
+
+.btn{
+
+padding:14px 25px;
+
+font-size:15px;
+
+}
+
+
+/* ========================================= */
+/* SECTION TITLE */
+/* ========================================= */
+
+.section-title h2{
+
+font-size:28px;
+
+}
+
+
+/* ========================================= */
+/* SCROLL TOP */
+/* ========================================= */
+
+.back-to-top{
+
+width:45px;
+
+height:45px;
+
+font-size:18px;
+
+right:15px;
+
+bottom:15px;
+
+}
+
+}
+
+
+/* ========================================= */
+/* EXTRA SMALL DEVICES */
+/* MAX WIDTH 400PX */
+/* ========================================= */
+
+@media(max-width:400px){
+
+.hero-content h1{
+
+font-size:28px;
+
+}
+
+.section-title h2{
+
+font-size:24px;
+
+}
+
+.hero-content p{
+
+font-size:15px;
+
+}
+
+.logo-text{
+
+display:none;
+
+}
+
+}
+
+
+/* ========================================= */
+/* LANDSCAPE MOBILE */
+/* ========================================= */
+
+@media(max-height:500px){
+
+.hero{
+
+height:auto;
+
+padding:150px 20px 80px;
+
+}
+
+}
+
+
+/* ========================================= */
+/* PRINT STYLES */
+/* ========================================= */
+
+@media print{
+
+.header,
+.footer,
+.back-to-top,
+.hero-buttons,
+.team-socials{
+
+display:none;
+
+}
+
+body{
+
+background:#fff;
+
+color:#000;
+
+}
+
+}
+
+
+/* ========================================= */
+/* END OF RESPONSIVE.CSS */
+/* ========================================= */
